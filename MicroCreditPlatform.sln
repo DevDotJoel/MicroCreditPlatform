@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MicroCreditPlatform.API", "MicroCreditPlatform.API\MicroCreditPlatform.API.csproj", "{241B73D5-61D7-437D-AE87-ED4710A86C15}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MicroCreditPlatform.Domain", "MicroCreditPlatform.Domain\MicroCreditPlatform.Domain.csproj", "{F188A0F4-95C2-4150-8175-705896B5FD28}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MicroCreditPlatform.Application", "MicroCreditPlatform.Application\MicroCreditPlatform.Application.csproj", "{5C3BB97B-C3A7-4BC0-B14F-9CCB9AA65FFF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MicroCreditPlatform.Infrastructure", "MicroCreditPlatform.Infrastructure\MicroCreditPlatform.Infrastructure.csproj", "{35AE1CB3-CA49-4AC9-AAB0-3DFCBC1F16AD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MicroCreditPlatform.Tests", "MicroCreditPlatform.Tests\MicroCreditPlatform.Tests.csproj", "{13AA5342-EA4C-42D2-BAAE-2E4EAE1CDC18}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{241B73D5-61D7-437D-AE87-ED4710A86C15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{241B73D5-61D7-437D-AE87-ED4710A86C15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{241B73D5-61D7-437D-AE87-ED4710A86C15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{241B73D5-61D7-437D-AE87-ED4710A86C15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F188A0F4-95C2-4150-8175-705896B5FD28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F188A0F4-95C2-4150-8175-705896B5FD28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F188A0F4-95C2-4150-8175-705896B5FD28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F188A0F4-95C2-4150-8175-705896B5FD28}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C3BB97B-C3A7-4BC0-B14F-9CCB9AA65FFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C3BB97B-C3A7-4BC0-B14F-9CCB9AA65FFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C3BB97B-C3A7-4BC0-B14F-9CCB9AA65FFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C3BB97B-C3A7-4BC0-B14F-9CCB9AA65FFF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35AE1CB3-CA49-4AC9-AAB0-3DFCBC1F16AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35AE1CB3-CA49-4AC9-AAB0-3DFCBC1F16AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35AE1CB3-CA49-4AC9-AAB0-3DFCBC1F16AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35AE1CB3-CA49-4AC9-AAB0-3DFCBC1F16AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13AA5342-EA4C-42D2-BAAE-2E4EAE1CDC18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13AA5342-EA4C-42D2-BAAE-2E4EAE1CDC18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13AA5342-EA4C-42D2-BAAE-2E4EAE1CDC18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13AA5342-EA4C-42D2-BAAE-2E4EAE1CDC18}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
